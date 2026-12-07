@@ -1,0 +1,23 @@
+body{
+    background-color: #f5f7fa;
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: sans-serif;
+    line-height: 1.8;
+}
+
+h1{
+    background-color: #1e315f;
+    color: #FFFFFF;
+    padding: 16px;
+}
+
+h2{
+    border-left: 6px solid #1e3a5f;
+    padding-left: 10px;
+}
+
+li{
+    margin-bottom: 6px;
+}
+
